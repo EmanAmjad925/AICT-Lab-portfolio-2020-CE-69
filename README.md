@@ -1,6 +1,6 @@
 # Applications of ICT — Lab Portfolio (CMPE-113L)
 
-Repository containing lab manuals and completed tasks for **CMPE-113L: Applications of ICT** (1st Semester, Session 2026) at the **Department of Computer Engineering, University of Engineering & Technology (UET), Lahore
+Repository containing lab manuals and completed tasks for **CMPE-113L: Applications of Information and communication technology (1st Semester, Session 2026) at the **Department of Computer Engineering, University of Engineering & Technology (UET), Lahore
 
 * **Student:** Eman Amjad (`2026-CE-69`)
 * **Instructor:** Ms. Aqsa Ilyas
